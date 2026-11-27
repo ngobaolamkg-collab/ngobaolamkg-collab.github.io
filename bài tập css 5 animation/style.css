@@ -1,0 +1,63 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Arial, sans-serif; background: #12172b; color: #fff; padding: 40px 20px; }
+h1 { text-align: center; margin-bottom: 40px; }
+
+.grid { display: flex; flex-wrap: wrap; gap: 24px; justify-content: center; }
+.item {
+  width: 220px; height: 220px;
+  background: #1d2440; border-radius: 16px;
+  display: flex; flex-direction: column;
+  justify-content: center; align-items: center; gap: 24px;
+}
+.item p { font-size: 14px; color: #aab3d1; }
+
+/* 1. Spinner xoay */
+.spinner {
+  width: 50px; height: 50px;
+  border: 6px solid #33406b;
+  border-top-color: #ffb703;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* 2. Ba chấm nhảy */
+.dots { display: flex; gap: 8px; }
+.dots span {
+  width: 14px; height: 14px; border-radius: 50%;
+  background: #4cc9f0;
+  animation: bounce 0.8s ease-in-out infinite;
+}
+.dots span:nth-child(2) { animation-delay: 0.15s; }
+.dots span:nth-child(3) { animation-delay: 0.3s; }
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-16px); }
+}
+
+/* 3. Nút nhấp nháy */
+.pulse {
+  padding: 12px 26px; border: none; border-radius: 30px;
+  background: #e63946; color: #fff; font-size: 16px; cursor: pointer;
+  animation: pulse 1.5s infinite;
+}
+@keyframes pulse {
+  0%   { box-shadow: 0 0 0 0 rgba(230, 57, 70, 0.7); }
+  70%  { box-shadow: 0 0 0 18px rgba(230, 57, 70, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(230, 57, 70, 0); }
+}
+
+/* 4. Bóng nảy + đổi màu */
+.ball {
+  width: 40px; height: 40px; border-radius: 50%;
+  animation: ball 1.2s ease-in-out infinite alternate;
+}
+@keyframes ball {
+  0%   { transform: translateY(-30px); background: #f72585; }
+  50%  { background: #7209b7; }
+  100% { transform: translateY(30px);  background: #4cc9f0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; }
+}
