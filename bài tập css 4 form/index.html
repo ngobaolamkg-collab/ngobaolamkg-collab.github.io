@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bài 4 - Form đăng ký</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <form class="form" onsubmit="return false;">
+    <h2>Đăng ký tài khoản</h2>
+
+    <div class="field">
+      <input type="text" id="name" placeholder=" " required>
+      <label for="name">Họ và tên</label>
+    </div>
+    <div class="field">
+      <input type="email" id="email" placeholder=" " required>
+      <label for="email">Email</label>
+    </div>
+    <div class="field">
+      <input type="password" id="pass" placeholder=" " required minlength="6">
+      <label for="pass">Mật khẩu</label>
+    </div>
+
+    <label class="check"><input type="checkbox" required> Tôi đồng ý với điều khoản</label>
+
+    <button type="submit">Đăng ký</button>
+    <p class="note">Đã có tài khoản? <a href="#">Đăng nhập</a></p>
+  </form>
+</body>
+</html>
