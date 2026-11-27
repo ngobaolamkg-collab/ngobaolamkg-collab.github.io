@@ -1,0 +1,17 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { min-height: 100vh; display: flex; justify-content: center; align-items: center; background: #12172b; font-family: Arial, sans-serif; padding: 20px; }
+.game { width: 380px; max-width: 100%; background: #1d2440; color: #fff; padding: 30px; border-radius: 16px; text-align: center; }
+h1 { font-size: 24px; margin-bottom: 8px; }
+.sub { color: #aab3d1; margin-bottom: 20px; }
+#form { display: flex; gap: 8px; }
+#guess { flex: 1; padding: 12px; border: 2px solid #33406b; border-radius: 8px; background: #12172b; color: #fff; font-size: 16px; outline: none; }
+#guess:focus { border-color: #ffb703; }
+#submit, .restart { padding: 0 20px; border: none; border-radius: 8px; background: #ffb703; color: #1f2a44; font-weight: bold; cursor: pointer; }
+.message { margin: 20px 0 10px; min-height: 26px; font-size: 18px; font-weight: bold; }
+.message.low  { color: #4cc9f0; }
+.message.high { color: #f72585; }
+.message.win  { color: #06d6a0; }
+.message.lose { color: #e63946; }
+.left, .past { color: #aab3d1; margin-top: 6px; font-size: 14px; }
+.restart { margin-top: 20px; padding: 12px 24px; }
+.hidden { display: none; }

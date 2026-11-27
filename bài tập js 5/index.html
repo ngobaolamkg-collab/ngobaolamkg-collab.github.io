@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bài 5 - Đoán số</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game">
+    <h1>Đoán số từ 1 đến 100</h1>
+    <p class="sub">Bạn có <b>7</b> lượt đoán.</p>
+
+    <form id="form">
+      <input type="number" id="guess" min="1" max="100" placeholder="Nhập số..." required>
+      <button type="submit" id="submit">Đoán</button>
+    </form>
+
+    <p id="message" class="message"></p>
+    <p class="left">Lượt còn lại: <b id="left">7</b></p>
+    <p class="past">Các số đã đoán: <span id="past">—</span></p>
+
+    <button id="restart" class="restart hidden">Chơi lại</button>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
