@@ -1,0 +1,40 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Arial, sans-serif; }
+
+/* Grid cho toàn trang */
+.page {
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+  grid-template-areas:
+    "header header"
+    "nav    nav"
+    "main   aside"
+    "footer footer";
+  gap: 12px;
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: 0 12px;
+  min-height: 90vh;
+  grid-template-rows: auto auto 1fr auto;
+}
+header { grid-area: header; background: #1f2a44; color: #fff; padding: 30px; text-align: center; font-size: 24px; border-radius: 8px; }
+nav     { grid-area: nav; background: #2d3b5e; border-radius: 8px;
+          display: flex; justify-content: space-around; }   /* Flexbox */
+nav a   { color: #fff; text-decoration: none; padding: 14px; }
+nav a:hover { color: #ffb703; }
+main    { grid-area: main; background: #e8edf5; padding: 20px; border-radius: 8px; }
+aside   { grid-area: aside; background: #fff3cd; padding: 20px; border-radius: 8px; }
+footer  { grid-area: footer; background: #1f2a44; color: #fff; padding: 16px; text-align: center; border-radius: 8px; }
+
+main p { margin: 10px 0 16px; line-height: 1.5; }
+.boxes { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+.box { background: #fff; padding: 30px; text-align: center; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,.1); }
+
+/* Responsive: màn hình nhỏ xếp 1 cột */
+@media (max-width: 700px) {
+  .page {
+    grid-template-columns: 1fr;
+    grid-template-areas: "header" "nav" "main" "aside" "footer";
+  }
+  .boxes { grid-template-columns: 1fr; }
+}
