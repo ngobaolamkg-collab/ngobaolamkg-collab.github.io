@@ -1,0 +1,43 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Arial, sans-serif; background: #f4f6f8; }
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 30px;
+  background: #1f2a44;
+}
+.logo { color: #fff; font-size: 24px; font-weight: bold; text-decoration: none; }
+
+.menu { list-style: none; display: flex; }
+.menu a {
+  display: block;
+  padding: 20px 22px;
+  color: #cfd6e6;
+  text-decoration: none;
+  position: relative;
+  transition: color 0.3s, background 0.3s;
+}
+.menu a:hover { color: #fff; background: #2d3b5e; }
+
+/* Gạch chân chạy ra khi hover */
+.menu a::after {
+  content: "";
+  position: absolute;
+  left: 50%; bottom: 10px;
+  width: 0; height: 3px;
+  background: #ffb703;
+  transition: width 0.3s, left 0.3s;
+}
+.menu a:hover::after,
+.menu a.active::after { width: 60%; left: 20%; }
+.menu a.active { color: #fff; }
+
+.content { text-align: center; padding: 60px 20px; }
+.content h1 { margin-bottom: 10px; color: #1f2a44; }
+
+@media (max-width: 600px) {
+  .navbar { flex-direction: column; padding: 10px; }
+  .menu { flex-wrap: wrap; justify-content: center; }
+}
