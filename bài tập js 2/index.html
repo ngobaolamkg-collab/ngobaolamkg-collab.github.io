@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bài 2 - Danh sách công việc</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <h1>Việc cần làm</h1>
+    <form id="form">
+      <input type="text" id="input" placeholder="Nhập công việc rồi nhấn Enter..." autocomplete="off">
+      <button type="submit">Thêm</button>
+    </form>
+
+    <div class="filters">
+      <button data-filter="all" class="active">Tất cả</button>
+      <button data-filter="todo">Chưa xong</button>
+      <button data-filter="done">Đã xong</button>
+    </div>
+
+    <ul id="list"></ul>
+    <p class="count" id="count"></p>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
